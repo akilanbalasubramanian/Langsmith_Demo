@@ -13,7 +13,7 @@ model = ChatOpenAI(model="gpt-4o-mini")
 chain = prompt | model | StrOutputParser()
 
 prompts = [
-    {"topic": "ChatGPT"},{"topic": "Gemini AI"}, {"topic": "Claude AI"}, {"topic": "Grok"}]
+    {"topic": "Python"},{"topic": "Javascript"}, {"topic": "PHP"}, {"topic": "Java"}]
 
 # This run is automatically recorded in LangSmith.
 
